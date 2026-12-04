@@ -1,0 +1,8 @@
+CopyOnWriteArrayList: 2 writers add 20 values each while 2 readers iterate
+  reader-1 finished 100 iteration rounds, largest snapshot = 40 elements, no ConcurrentModificationException
+  reader-2 finished 100 iteration rounds, largest snapshot = 40 elements, no ConcurrentModificationException
+  final list size = 40 (expected 40)
+
+ConcurrentHashMap: 4 threads build one shared word count
+  word counts: copy=2 list=4 map=3 merge=2 safe=3 thread=3
+  total words counted = 17

@@ -1,0 +1,13 @@
+without synchronization (3 threads x 100 increments each):
+  round 1: counter = 294 (expected 300)
+  round 2: counter = 300 (expected 300)
+  round 3: counter = 215 (expected 300)
+  round 4: counter = 214 (expected 300)
+  round 5: counter = 290 (expected 300)
+
+with synchronized increment:
+  round 1: counter = 300 (expected 300)
+  round 2: counter = 300 (expected 300)
+  round 3: counter = 300 (expected 300)
+  round 4: counter = 300 (expected 300)
+  round 5: counter = 300 (expected 300)
