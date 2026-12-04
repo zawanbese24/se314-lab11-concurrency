@@ -67,8 +67,8 @@ public class BankTransactionSystem {
                     }
                 }
                 appliedByClient[index] = applied;
-                System.out.println("  client-" + (index + 1) + ": " + deposits + " deposits, " + withdrawals
-                        + " withdrawals, " + rejected + " rejected, applied net = " + applied);
+                System.out.println("  client-" + (index + 1) + ": " + deposits + " deposits, "
+                        + withdrawals + " withdrawals, " + rejected + " rejected, applied net = " + applied);
             }, "client-" + (c + 1));
         }
         for (Thread client : clients) {
@@ -84,6 +84,9 @@ public class BankTransactionSystem {
         System.out.println("opening balance = " + OPENING_BALANCE);
         System.out.println("closing balance = " + account.balance());
         System.out.println("balance from applied transactions = " + expected);
-        System.out.println(account.balance() == expected ? "account balance is consistent" : "ACCOUNT BALANCE MISMATCH");
+        String verdict = account.balance() == expected
+                ? "account balance is consistent"
+                : "ACCOUNT BALANCE MISMATCH";
+        System.out.println(verdict);
     }
 }

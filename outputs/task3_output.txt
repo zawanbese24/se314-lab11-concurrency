@@ -1,6 +1,6 @@
 CopyOnWriteArrayList: 2 writers add 20 values each while 2 readers iterate
-  reader-1 finished 100 iteration rounds, largest snapshot = 40 elements, no ConcurrentModificationException
-  reader-2 finished 100 iteration rounds, largest snapshot = 40 elements, no ConcurrentModificationException
+  reader-1: 100 rounds, largest snapshot = 40, no ConcurrentModificationException
+  reader-2: 100 rounds, largest snapshot = 40, no ConcurrentModificationException
   final list size = 40 (expected 40)
 
 ConcurrentHashMap: 4 threads build one shared word count

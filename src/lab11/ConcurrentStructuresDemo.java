@@ -50,17 +50,19 @@ public class ConcurrentStructuresDemo {
                     }
                     largestSnapshot = Math.max(largestSnapshot, seen);
                 }
-                System.out.println("  reader-" + id + " finished " + READ_ROUNDS + " iteration rounds, largest snapshot = "
-                        + largestSnapshot + " elements, no ConcurrentModificationException");
+                System.out.println("  reader-" + id + ": " + READ_ROUNDS + " rounds, largest snapshot = "
+                        + largestSnapshot + ", no ConcurrentModificationException");
             }, "reader-" + id);
         }
         startAll(threads);
         joinAll(threads);
-        System.out.println("  final list size = " + list.size() + " (expected " + WRITERS * WRITES_PER_WRITER + ")");
+        System.out.println("  final list size = " + list.size()
+                + " (expected " + WRITERS * WRITES_PER_WRITER + ")");
     }
 
     private static void demoMap() throws InterruptedException {
-        System.out.println("ConcurrentHashMap: " + WORD_BATCHES.length + " threads build one shared word count");
+        System.out.println("ConcurrentHashMap: " + WORD_BATCHES.length
+                + " threads build one shared word count");
         Map<String, Integer> counts = new ConcurrentHashMap<>();
         Thread[] threads = new Thread[WORD_BATCHES.length];
         for (int t = 0; t < WORD_BATCHES.length; t++) {

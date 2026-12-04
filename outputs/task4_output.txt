@@ -1,9 +1,9 @@
-  client-1: 10 deposits, 7 withdrawals, 3 rejected, applied net = 218
-  client-4: 13 deposits, 7 withdrawals, 0 rejected, applied net = 263
-  client-2: 10 deposits, 8 withdrawals, 2 rejected, applied net = 12
-  client-5: 6 deposits, 7 withdrawals, 7 rejected, applied net = 8
-  client-3: 6 deposits, 11 withdrawals, 3 rejected, applied net = -170
+  client-2: 9 deposits, 8 withdrawals, 3 rejected, applied net = -27
+  client-5: 11 deposits, 9 withdrawals, 0 rejected, applied net = 97
+  client-1: 9 deposits, 9 withdrawals, 2 rejected, applied net = 110
+  client-4: 10 deposits, 9 withdrawals, 1 rejected, applied net = 153
+  client-3: 11 deposits, 7 withdrawals, 2 rejected, applied net = 192
 opening balance = 50
-closing balance = 381
-balance from applied transactions = 381
+closing balance = 575
+balance from applied transactions = 575
 account balance is consistent
